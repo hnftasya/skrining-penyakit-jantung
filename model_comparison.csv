@@ -1,0 +1,4 @@
+Algoritma,Best_Params,CV_ROC_AUC,Test_Accuracy,Test_Precision,Test_Recall,Test_F1_Score,Test_ROC_AUC
+Logistic Regression,"{'classifier__C': 0.1, 'classifier__solver': 'liblinear'}",0.9111,0.8525,0.8333,0.9091,0.8696,0.8939
+Support Vector Machine (SVM),"{'classifier__C': 1.0, 'classifier__gamma': 'scale', 'classifier__kernel': 'linear'}",0.9106,0.8033,0.7838,0.8788,0.8286,0.8983
+Random Forest,"{'classifier__max_depth': 4, 'classifier__min_samples_split': 2, 'classifier__n_estimators': 100}",0.9093,0.7705,0.7436,0.8788,0.8056,0.8907
